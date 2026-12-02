@@ -1,0 +1,4 @@
+{"id":"refund-email","output":"You should see the refund within 5 business days."}
+{"id":"ticket-route","output":"{\"queue\":\"support\",\"labels\":[\"refund\"]}"}
+{"id":"inventory-json","output":"{\"available\":true}"}
+{"id":"handoff-tone","output":"If you have questions, reply to this email."}

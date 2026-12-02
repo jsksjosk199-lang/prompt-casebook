@@ -1,0 +1,4 @@
+{"id":"refund-email","contains":["within 5 business days"],"excludes":["guaranteed instantly"]}
+{"id":"ticket-route","json_equals":{"/queue":"billing","/labels/0":"refund"}}
+{"id":"inventory-json","json_equals":{"/available":true}}
+{"id":"handoff-tone","contains":["reply to this email"]}
